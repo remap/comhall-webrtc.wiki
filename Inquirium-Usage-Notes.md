@@ -14,10 +14,12 @@ Secondly, as documented in the "two camera" setup in the readme, you can specify
 #### github repo notes
 
 when you `git clone` this repo the first time, you need to also pull the socket.io submodule otherwise execution will fail because of the missing library. There is no warning for this other than in the console.
+
+If you are pulling the repo for the first time into a fresh directory, do this:
 ~~~
 git clone --recursive <URL-OF-REPOSITORY>
 ~~~
-If you have already pulled the repo without the `--recursive` flag, you can do this:
+If you have ALREADY pulled the repo without the `--recursive` flag, you can do this:
 ~~~
 cd <REPO-DIRECTORY>
 git submodule init

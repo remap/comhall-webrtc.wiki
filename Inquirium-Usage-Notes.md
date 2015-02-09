@@ -13,7 +13,7 @@ Secondly, as documented in the "two camera" setup in the readme, you can specify
 
 #### github repo notes
 
-when you `git clone` this repo the first time, you need to also pull the socket.io submodule otherwise execution will fail because of the missing library. There is no warning for this other than in the console.
+when you `git clone` this repo the first time, you need to also pull the socket.io submodule otherwise execution will fail because of the missing library. There is no warning for this other than in the browser's javascript console.
 
 If you are pulling the repo for the first time into a fresh directory, do this:
 ~~~

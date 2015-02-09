@@ -3,9 +3,9 @@ THEORY OF OPERATION:
 The system seems to consist of four elements: 
 
 * **PRODUCER**, an HTML5 webapp that uses the video API to grab the video sources. It connects to a webservice written in NodeJS to publish its video stream using WebRTC protocols (?)
-* **CONSUMER**, another HTML5 webapp which can query the NodeJS webserice to discover and display WebRTC streams from PRODUCER
+* **CONSUMER**, another HTML5 webapp which can query the NodeJS webservice to discover and display WebRTC streams from PRODUCER
 * The **NodeJS webservice** that listens on either port 3001 or port 3002. It provides the bridge between the webapps.
-* a **Python HTTP server** that listens on port 8000, which is what actually delivers the webapp to a browser
+* a **Python HTTP server** that listens on port 8000, which is what delivers the webapps' files to a browser. It is not part of the WebRTC critical path.
 
 To run everything, you need to run the node webservice, which is what enables producers to publish to consumers as a "central switchboard". You also have to run the python http server to serve the files for `http://localhost:8000/consumer` and `http://localhost:8000/producer` because the node program is not programmed to do that. 
 

@@ -1,6 +1,8 @@
 THEORY OF OPERATION:
 
-The system seems to consist of four elements: 
+This [high-level overview of WebRTC](http://www.innoarchitech.com/what-is-webrtc-and-how-does-it-work) can help explain the acronyms littered throughout the source code.
+
+The system consists of four elements: 
 
 * **PRODUCER**, an HTML5 webapp that uses the video API to grab the video sources. It connects to a webservice written in NodeJS to publish its video stream using WebRTC protocols (?)
 * **CONSUMER**, another HTML5 webapp which can query the NodeJS webservice to discover and display WebRTC streams from PRODUCER
@@ -26,4 +28,6 @@ git submodule init
 git submodule update
 ~~~
 After you do any pulls afterwards, use `git submodule update --recursive` to update the submodules.
+
+NOTE: If you are using [GitHub for Mac](https://mac.github.com/) to do the initial clone, it seems to initialize the submodules for you. Yay!
 

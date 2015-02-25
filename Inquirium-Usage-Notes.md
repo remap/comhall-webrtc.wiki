@@ -33,6 +33,6 @@ After you do any pulls afterwards, use `git submodule update --recursive` to upd
 
 NOTE: If you are using [GitHub for Mac](https://mac.github.com/) to do the initial clone, it seems to initialize the submodules for you. Yay!
 
-## Understanding the source code
+#### Understanding the source code
 
 This [high-level overview of WebRTC](http://www.innoarchitech.com/what-is-webrtc-and-how-does-it-work) can help explain the WebRTC acronyms littered throughout the source code.
